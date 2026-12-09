@@ -1,20 +1,20 @@
 {
-  "name": "simplextree",
-  "package": "simplextree",
-  "version": "1.0.0",
-  "title": "مكتبة simplextree — مكتبة simplextree للغة APL للغة APL",
-  "description": "مكتبة simplextree للغة APL. كلمات عربية للغة APL تلف حزمة simplextree.",
-  "entry": "simplextree_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "simplextree"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "simplextree"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-simplextree"
+ "name": "simplextree",
+ "package": "simplextree",
+ "version": "1.0.0",
+ "title": "مكتبة simplextree للغة APL",
+ "description": "مكتبة simplextree للغة APL. كلمات عربية للغة APL تلف حزمة simplextree.",
+ "entry": "simplextree_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "simplextree"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "simplextree"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-simplextree"
 }
