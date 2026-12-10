@@ -3,7 +3,7 @@
  "package": "simplextree",
  "version": "1.0.0",
  "title": "مكتبة simplextree للغة APL",
- "description": "مكتبة simplextree للغة APL. كلمات عربية للغة APL تلف حزمة simplextree.",
+ "description": "بناء المركّبات المبسّطة وتحليلها بأسماء عربية: الرؤوس والمجموعات.",
  "entry": "simplextree_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
